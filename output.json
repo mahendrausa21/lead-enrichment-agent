@@ -1,0 +1,160 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "ok",
+    "pages_fetched": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/contact-sales/",
+      "https://www.postman.com/company/contact-us/",
+      "https://www.postman.com/pricing/"
+    ],
+    "data": {
+      "company_overview": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streams collaboration so you can create better APIs—faster.",
+      "target_audience": "Developers building and testing APIs",
+      "contact_emails": [
+        "info@postman.com",
+        "info-jp@postman.com",
+        "help@postman.com"
+      ],
+      "leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO & Co-founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhinavasthana"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": null,
+          "linkedin_url": "https://www.linkedin.com/in/ankit-sobti"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": null,
+          "linkedin_url": "https://www.linkedin.com/in/abhijitkane"
+        }
+      ],
+      "confidence_score": 0.96
+    },
+    "usage": {
+      "model": "openai/gpt-oss-120b",
+      "prompt_tokens": 5531,
+      "completion_tokens": 616,
+      "total_tokens": 6147,
+      "estimated_cost_usd": 0.001199
+    },
+    "warnings": [],
+    "error": null,
+    "elapsed_seconds": 49.1
+  },
+  {
+    "domain": "supabase.com",
+    "status": "ok",
+    "pages_fetched": [
+      "https://supabase.com/",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/pricing"
+    ],
+    "data": {
+      "company_overview": "Supabase provides a full Postgres database for every project, combined with built-in Auth, Edge Functions, Storage, Realtime, Vector search and instant REST Data APIs. It offers an open‑source backend platform that lets developers build, scale, and manage applications without managing servers.",
+      "target_audience": "Developers building full‑stack applications",
+      "contact_emails": [
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "abuse@supabase.com",
+        "security@supabase.com",
+        "help-events@supabase.com"
+      ],
+      "leadership": [
+        {
+          "name": "Paul Copplestone",
+          "role": "Co‑founder & CEO",
+          "linkedin_url": "https://www.linkedin.com/in/paulcopplestone"
+        },
+        {
+          "name": "Ant Wilson",
+          "role": "Co‑founder",
+          "linkedin_url": "https://www.linkedin.com/in/ant-wilson-46179937"
+        },
+        {
+          "name": "Rory Wilding",
+          "role": "Chief Operating Officer / CCO",
+          "linkedin_url": "https://www.linkedin.com/in/rory-wilding-00297a45"
+        },
+        {
+          "name": "William Harmer",
+          "role": "CISO",
+          "linkedin_url": null
+        },
+        {
+          "name": "Chase Granberry",
+          "role": "Head of Elixir Development",
+          "linkedin_url": null
+        },
+        {
+          "name": "Craig Cannon",
+          "role": "Head of Developer Relations and Marketing",
+          "linkedin_url": null
+        },
+        {
+          "name": "Tracy Lane",
+          "role": "General Counsel",
+          "linkedin_url": null
+        }
+      ],
+      "confidence_score": 0.96
+    },
+    "usage": {
+      "model": "openai/gpt-oss-120b",
+      "prompt_tokens": 5348,
+      "completion_tokens": 1292,
+      "total_tokens": 6640,
+      "estimated_cost_usd": 0.001577
+    },
+    "warnings": [],
+    "error": null,
+    "elapsed_seconds": 43.6
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "ok",
+    "pages_fetched": [
+      "https://vapi.ai/",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/sales"
+    ],
+    "data": {
+      "company_overview": "Vapi is a developer‑centric Voice AI platform that lets teams build, test, and deploy voice agents quickly and at scale. It provides an API-native, unified platform with real-time monitoring, enterprise-grade configurability, sub-500ms latency, and SOC 2, HIPAA, and PCI compliant features.",
+      "target_audience": "Enterprises and teams building voice AI agents",
+      "contact_emails": [],
+      "leadership": [
+        {
+          "name": "Jordan Dearsley",
+          "role": "Founder & CEO",
+          "linkedin_url": "https://www.linkedin.com/in/jordandearsley"
+        },
+        {
+          "name": "Nikhil Gupta",
+          "role": "Founder & CTO",
+          "linkedin_url": null
+        }
+      ],
+      "confidence_score": 0.82
+    },
+    "usage": {
+      "model": "openai/gpt-oss-120b",
+      "prompt_tokens": 3298,
+      "completion_tokens": 656,
+      "total_tokens": 3954,
+      "estimated_cost_usd": 0.000888
+    },
+    "warnings": [
+      "https://vapi.ai/about: http_404",
+      "https://vapi.ai/team: http_404"
+    ],
+    "error": null,
+    "elapsed_seconds": 25.1
+  }
+]
